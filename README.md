@@ -1,8 +1,13 @@
-# Task Manager API with WebSocket Chat
+# FastAPI Task Manager with WebSocket Chat
 
-## Запуск локально
+## Старт
 
-1. Создать виртуальное окружение:
-   ```bash
-   python -m venv .venv
-   source .venv/bin/activate
+```bash
+uvicorn app.main:app --reload --host 0.0.0.0 --port 8000
+
+```
+## Через Python 
+
+```bash
+python app/main.py
+```
